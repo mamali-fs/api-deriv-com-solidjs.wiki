@@ -71,7 +71,12 @@ export const derivApiMachine = (initial = 'home') => ({
 
 
 ## What have we learned:
+- "Solid more react than react itself" (quotes from our team and the internet :)
+- tailwind makes code a bit messy but it is easy to handy and readable
+- model based tests are easy to write and update and help describing complex app structure and automatically generate all possible tests paths
 
+## Plans for the future:
+- it can be more fun and more engaging if we code together in one or two days instead of separating project to tasks and work on it individually
 
 
 
