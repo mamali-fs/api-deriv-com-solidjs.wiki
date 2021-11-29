@@ -64,6 +64,8 @@ export const derivApiMachine = (initial = 'home') => ({
 
 ## Cypress End to End testing:
 
+`npm run e2e`
+
 ![image](https://user-images.githubusercontent.com/91898870/143843122-785a422b-d28d-4d5e-af07-e1f9da007aac.png)
 
 
