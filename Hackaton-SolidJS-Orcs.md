@@ -66,6 +66,10 @@ export const derivApiMachine = (initial = 'home') => ({
 ## Image snapshot test example:
 ![image](https://user-images.githubusercontent.com/91898870/143831895-c6d49ffc-0bfd-49a7-9e50-fa6fd5c64398.png)
 
+## Performance Tests (Lighthouse, Accessibility)
+![image](https://user-images.githubusercontent.com/91898870/143841407-19375eec-cf7d-404a-9ca8-0df9dfebb1be.png)
+
+
 ## What have we learned:
 
 
