@@ -2,7 +2,7 @@
 ![image](https://user-images.githubusercontent.com/91898870/143840953-4b3368db-2b8f-4c08-b5bc-9ac899d30b16.png)
 ![image](https://user-images.githubusercontent.com/91898870/143836284-2ed6f486-c061-4bb3-b12d-d7ffb5283bb7.png)
 
-[solid.deriv.api.com](https://api-deriv-com-solidjs.vercel.app/)
+[solid.deriv.api.com](https://api-deriv-com-solidjs-git-fork-hubert-deriv-home-a3bff2-reza-fs.vercel.app/)
 
 ## Why Solid-JS
 
