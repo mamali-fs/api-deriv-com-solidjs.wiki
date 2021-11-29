@@ -1,4 +1,5 @@
 ## Solid Orc Team
+![image](https://user-images.githubusercontent.com/91898870/143840953-4b3368db-2b8f-4c08-b5bc-9ac899d30b16.png)
 ![image](https://user-images.githubusercontent.com/91898870/143836284-2ed6f486-c061-4bb3-b12d-d7ffb5283bb7.png)
 
 [solid.deriv.api.com](https://api-deriv-com-solidjs-git-registration-page-reza-fs.vercel.app/)
@@ -25,9 +26,48 @@ A utility-first CSS framework packed with classes like flex, pt-4, text-center a
 
 
 
+## Model Based Testing
+[Deriv API State Machine](https://github.com/mamali-fs/api-deriv-com-solidjs/blob/master/cypress/support/machine_blueprints/derivApiMachine.js)
+```javascript
+export const derivApiMachine = (initial = 'home') => ({
+  id: "current_api_deriv_com",
+  initial,
+  on: { CLICK_PLAYGROUND: "playground", CLICK_DOCUMENTATION: "documentation" },
+  states: {
+    documentation: {
+      on: { ...documentationNavigationEvents },
+    },
+    registration: {
+      on: { ...documentationNavigationEvents },
+    },
+    guide: {
+      on: { ...documentationNavigationEvents },
+    },
+    playground: {
+      on: { CLICK_HOME: "home", CLICK_DOCUMENTATION: "documentation" },
+    },
+    home: {
+      on: { CLICK_PLAYGROUND: "playground", CLICK_DOCUMENTATION: "documentation" },
+    },
+    faq: {
+      on: { ...documentationNavigationEvents },
+    },
+    jsonSchemas: {
+      on: { ...documentationNavigationEvents },
+    },
+    bugBounty: {
+      on: { ...documentationNavigationEvents },
+    },
+  },
+});
+```
+
 
 ## Image snapshot test example:
 ![image](https://user-images.githubusercontent.com/91898870/143831895-c6d49ffc-0bfd-49a7-9e50-fa6fd5c64398.png)
+
+## What have we learned:
+
 
 
 
