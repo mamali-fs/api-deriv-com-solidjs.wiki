@@ -1,4 +1,6 @@
-# Welcome to the api-deriv-com-solidjs wiki!
+## Solid Orc Team
+![image](https://user-images.githubusercontent.com/91898870/143836284-2ed6f486-c061-4bb3-b12d-d7ffb5283bb7.png)
+
 
 ## Why Solid-JS
 
