@@ -15,3 +15,8 @@ Svelte: best on small project, solid-js, preact (decent at small and medium and 
 ![image](https://user-images.githubusercontent.com/91898870/143831501-34d80645-958b-4c3c-9b7c-54b3a1dbc7dc.png)
 
 
+## Image snapshot test example:
+![image](https://user-images.githubusercontent.com/91898870/143831895-c6d49ffc-0bfd-49a7-9e50-fa6fd5c64398.png)
+
+
+
