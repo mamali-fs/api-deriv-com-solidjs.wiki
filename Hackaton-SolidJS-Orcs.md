@@ -62,6 +62,11 @@ export const derivApiMachine = (initial = 'home') => ({
 });
 ```
 
+## Cypress End to End testing:
+
+![image](https://user-images.githubusercontent.com/91898870/143843122-785a422b-d28d-4d5e-af07-e1f9da007aac.png)
+
+
 
 ## Image snapshot test example:
 ![image](https://user-images.githubusercontent.com/91898870/143831895-c6d49ffc-0bfd-49a7-9e50-fa6fd5c64398.png)
